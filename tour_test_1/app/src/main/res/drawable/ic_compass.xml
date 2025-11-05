@@ -1,0 +1,13 @@
+<!-- ic_compass.xml -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0">
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2c-5.514,0 -10,4.486 -10,10c0,5.514 4.486,10 10,10s10,-4.486 10,-10c0,-5.514 -4.486,-10 -10,-10zM12,20c-4.411,0 -8,-3.589 -8,-8s3.589,-8 8,-8s8,3.589 8,8s-3.589,8 -8,8zM11,7.5l1.5,0l0,3l2.5,0l-4,5l-4,-5l2.5,0l0,-3l1.5,0l0,3.5z" />
+
+</vector>

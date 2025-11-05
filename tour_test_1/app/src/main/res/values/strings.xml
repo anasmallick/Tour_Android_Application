@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">tour_test_1</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Tour Map</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="wi">Weather Forecast and Info</string>
+    <string name="tour">SP Tour Guider</string>
+    <string name="inf">Tourist Guide Information When planning a trip,Forget big cities like Amsterdam and London, we find 16 smaller but stunning cities in Europe that can light up your Instagram and rack up likes.Sun-kissed Croatia is most magical when seen from its turquoise waters.A guide to Schengen visas, the costs, the application process and a full list of countries whose nationals must apply or are exempted.</string>
+
+    <string name="location">LOCATION PAGE</string>
+    <string name="trip">TRIPS VIDEOS</string>
+    <string name="weather">WEATHER FORECAST</string>
+    <string name="info">INFO FOR TOURIST SPOTS</string>
+    <string name="video">VIDEOS FOR TOURIST FOR GUIDE</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

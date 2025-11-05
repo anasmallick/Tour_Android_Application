@@ -1,0 +1,19 @@
+<!-- marker_icon.xml -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Background color of the marker icon -->
+    <solid android:color="#FF4081" />
+
+    <!-- Size of the marker icon -->
+    <size
+        android:width="48dp"
+        android:height="48dp" />
+
+    <!-- Border around the marker icon -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFF" />
+
+</shape>
